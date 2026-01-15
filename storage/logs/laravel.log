@@ -1,0 +1,488 @@
+[2025-11-24 16:30:07] local.INFO: Render called {"search":"","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:30:07] local.INFO: Query result {"count":2,"total":2} 
+[2025-11-24 16:33:10] local.INFO: Render called {"search":"","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:33:10] local.INFO: Query result {"count":2,"total":2} 
+[2025-11-24 16:35:22] local.INFO: Render called {"search":"","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:35:23] local.INFO: Query result {"count":2,"total":2} 
+[2025-11-24 16:35:38] local.INFO: Render called {"search":"satu","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:35:38] local.INFO: Applying search filter {"searchTerm":"satu"} 
+[2025-11-24 16:35:38] local.INFO: Query result {"count":1,"total":1} 
+[2025-11-24 16:36:01] local.INFO: Render called {"search":"tiga","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:36:01] local.INFO: Applying search filter {"searchTerm":"tiga"} 
+[2025-11-24 16:36:01] local.INFO: Query result {"count":0,"total":0} 
+[2025-11-24 16:36:15] local.INFO: Render called {"search":"dua","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:36:15] local.INFO: Applying search filter {"searchTerm":"dua"} 
+[2025-11-24 16:36:15] local.INFO: Query result {"count":1,"total":1} 
+[2025-11-24 16:36:35] local.INFO: Render called {"search":"","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:36:35] local.INFO: Query result {"count":2,"total":2} 
+[2025-11-24 16:43:40] local.INFO: Render called {"search":"satu","filterJenjang":"","filterStatus":""} 
+[2025-11-24 16:43:40] local.INFO: Applying search filter {"searchTerm":"satu"} 
+[2025-11-24 16:43:40] local.INFO: Query result {"count":1,"total":1} 
+[2025-11-24 16:44:40] local.INFO: Render called {"search":"","filterJenjang":"TK","filterStatus":""} 
+[2025-11-24 16:44:40] local.INFO: Applying jenjang filter {"jenjang":"TK"} 
+[2025-11-24 16:44:40] local.INFO: Query result {"count":0,"total":0} 
+[2025-11-24 17:03:05] local.INFO: Profile accessed {"user_id":2,"has_pendaftaran":true} 
+[2025-11-24 17:05:21] local.INFO: Profile accessed {"user_id":2,"has_pendaftaran":true} 
+[2025-11-24 17:07:20] local.INFO: Profile accessed {"user_id":2,"has_pendaftaran":true} 
+[2025-11-24 17:09:33] local.INFO: Profile accessed {"user_id":2,"has_pendaftaran":true} 
+[2025-11-24 17:13:19] local.INFO: Profile accessed {"user_id":2,"has_pendaftaran":true} 
+[2025-11-24 17:19:44] local.INFO: Profile accessed {"user_id":3,"has_pendaftaran":true} 
+[2025-12-15 12:36:17] local.INFO: RegistrationWizard mount {"user_id":15,"has_existing":false} 
+[2025-12-15 12:36:37] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2025-12-15 12:36:37] local.INFO: nextStep called {"currentStep":1} 
+[2025-12-15 12:36:38] local.INFO: Moved to next step {"newStep":2} 
+[2025-12-15 12:38:21] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2025-12-15 12:38:21] local.INFO: nextStep called {"currentStep":2} 
+[2025-12-15 12:38:21] local.INFO: Moved to next step {"newStep":3} 
+[2025-12-15 12:38:43] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2025-12-15 12:38:43] local.INFO: nextStep called {"currentStep":3} 
+[2025-12-15 12:38:43] local.INFO: Moved to next step {"newStep":4} 
+[2025-12-15 12:40:22] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2025-12-15 12:40:22] local.INFO: nextStep called {"currentStep":4} 
+[2025-12-15 12:40:22] local.INFO: Moved to next step {"newStep":5} 
+[2025-12-15 12:40:25] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2025-12-15 12:40:25] local.INFO: nextStep called {"currentStep":5} 
+[2025-12-15 12:40:25] local.INFO: Moved to next step {"newStep":6} 
+[2025-12-15 12:41:22] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2025-12-15 12:41:23] local.INFO: submit() method called {"user_id":15,"currentStep":6} 
+[2025-12-15 12:41:23] local.INFO: Starting DB transaction  
+[2025-12-15 12:41:23] local.INFO: Registration successful {"user_id":15,"no_peserta":"20250010","pendaftaran_id":10} 
+[2025-12-15 12:41:28] local.INFO: Redirecting to profile page  
+[2025-12-15 12:41:28] local.INFO: Profile accessed {"user_id":15,"has_pendaftaran":true} 
+[2025-12-15 12:42:09] local.INFO: Profile accessed {"user_id":15,"has_pendaftaran":true} 
+[2025-12-15 12:56:05] local.INFO: Profile accessed {"user_id":15,"has_pendaftaran":true} 
+[2025-12-15 14:49:36] local.INFO: Profile accessed {"user_id":15,"has_pendaftaran":true} 
+[2025-12-16 01:11:51] local.INFO: Profile accessed {"user_id":16,"has_pendaftaran":false} 
+[2025-12-16 01:12:22] local.INFO: RegistrationWizard mount {"user_id":16,"has_existing":false} 
+[2025-12-16 01:12:41] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2025-12-16 01:12:41] local.INFO: nextStep called {"currentStep":1} 
+[2025-12-16 01:12:42] local.INFO: Moved to next step {"newStep":2} 
+[2025-12-16 03:26:51] local.INFO: RegistrationWizard mount {"user_id":16,"has_existing":false} 
+[2025-12-16 04:08:58] local.INFO: Profile accessed {"user_id":16,"has_pendaftaran":false} 
+[2025-12-16 04:09:18] local.INFO: RegistrationWizard mount {"user_id":16,"has_existing":false} 
+[2025-12-16 04:27:51] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2025-12-16 04:27:51] local.INFO: nextStep called {"currentStep":1} 
+[2025-12-16 04:27:53] local.INFO: Moved to next step {"newStep":2} 
+[2025-12-16 04:34:28] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2025-12-16 04:34:28] local.INFO: nextStep called {"currentStep":2} 
+[2025-12-16 04:34:28] local.INFO: Moved to next step {"newStep":3} 
+[2025-12-16 04:34:50] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2025-12-16 04:34:50] local.INFO: nextStep called {"currentStep":3} 
+[2025-12-16 04:34:50] local.INFO: Moved to next step {"newStep":4} 
+[2025-12-16 04:37:03] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2025-12-16 04:37:03] local.INFO: nextStep called {"currentStep":4} 
+[2025-12-16 04:37:03] local.INFO: Moved to next step {"newStep":5} 
+[2025-12-16 04:37:22] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2025-12-16 04:37:22] local.INFO: nextStep called {"currentStep":5} 
+[2025-12-16 04:37:22] local.INFO: Moved to next step {"newStep":6} 
+[2025-12-16 04:38:50] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2025-12-16 04:38:50] local.INFO: submit() method called {"user_id":16,"currentStep":6} 
+[2025-12-16 04:38:50] local.INFO: Starting DB transaction  
+[2025-12-16 04:38:51] local.INFO: Registration successful {"user_id":16,"no_peserta":"20250011","pendaftaran_id":11} 
+[2025-12-16 04:38:56] local.INFO: Redirecting to profile page  
+[2025-12-16 04:38:58] local.INFO: Profile accessed {"user_id":16,"has_pendaftaran":true} 
+[2025-12-16 04:39:42] local.ERROR: The PHP GD extension is required, but is not installed. {"userId":16,"exception":"[object] (Exception(code: 0): The PHP GD extension is required, but is not installed. at C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\lib\\Cpdf.php:6207)
+[stacktrace]
+#0 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Adapter\\CPDF.php(674): Dompdf\\Cpdf->addPngFromFile('C:\\\\Users\\\\za120\\\\...', 51.0, 566.091375, 105.0, 120.0)
+#1 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer\\Image.php(63): Dompdf\\Adapter\\CPDF->image('C:\\\\Users\\\\za120\\\\...', 51.0, 155.798625, 105.0, 120.0, 'normal')
+#2 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(305): Dompdf\\Renderer\\Image->render(Object(Dompdf\\FrameDecorator\\Image))
+#3 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(140): Dompdf\\Renderer->_render_frame('image', Object(Dompdf\\FrameDecorator\\Image))
+#4 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Image))
+#5 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#6 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableCell))
+#7 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableRow))
+#8 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableRowGroup))
+#9 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Table))
+#10 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#11 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\FrameReflower\\Page.php(148): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#12 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\FrameDecorator\\AbstractFrameDecorator.php(915): Dompdf\\FrameReflower\\Page->reflow(NULL)
+#13 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Dompdf.php(815): Dompdf\\FrameDecorator\\AbstractFrameDecorator->reflow()
+#14 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(244): Dompdf\\Dompdf->render()
+#15 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(188): Barryvdh\\DomPDF\\PDF->render()
+#16 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(214): Barryvdh\\DomPDF\\PDF->output()
+#17 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Http\\Controllers\\User\\RegistrationCardController.php(63): Barryvdh\\DomPDF\\PDF->download('kartu-pendaftar...')
+#18 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php(47): App\\Http\\Controllers\\User\\RegistrationCardController->download()
+#19 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(266): Illuminate\\Routing\\ControllerDispatcher->dispatch(Object(Illuminate\\Routing\\Route), Object(App\\Http\\Controllers\\User\\RegistrationCardController), 'download')
+#20 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(212): Illuminate\\Routing\\Route->runController()
+#21 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(808): Illuminate\\Routing\\Route->run()
+#22 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Http\\Middleware\\RoleMiddleware.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): App\\Http\\Middleware\\RoleMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure), 'user')
+#25 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(51): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Auth\\Middleware\\Authenticate.php(64): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Auth\\Middleware\\Authenticate->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(88): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#33 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#34 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#35 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(75): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#40 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#41 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#42 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(786): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#43 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(750): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#44 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(739): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#45 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(201): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#46 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware.php(19): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#48 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Livewire\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#52 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#53 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(51): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#54 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(110): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#61 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(58): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#62 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#63 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#64 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#65 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php(26): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#66 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePathEncoding->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#67 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#68 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(176): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#69 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(145): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#70 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#71 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\public\\index.php(12): Illuminate\\Foundation\\Application->handleRequest(Object(Illuminate\\Http\\Request))
+#72 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(23): require_once('C:\\\\Users\\\\za120\\\\...')
+#73 {main}
+"} 
+[2025-12-16 04:40:32] local.INFO: Profile accessed {"user_id":16,"has_pendaftaran":true} 
+[2025-12-16 04:40:36] local.ERROR: The PHP GD extension is required, but is not installed. {"userId":16,"exception":"[object] (Exception(code: 0): The PHP GD extension is required, but is not installed. at C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\lib\\Cpdf.php:6207)
+[stacktrace]
+#0 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Adapter\\CPDF.php(674): Dompdf\\Cpdf->addPngFromFile('C:\\\\Users\\\\za120\\\\...', 51.0, 566.091375, 105.0, 120.0)
+#1 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer\\Image.php(63): Dompdf\\Adapter\\CPDF->image('C:\\\\Users\\\\za120\\\\...', 51.0, 155.798625, 105.0, 120.0, 'normal')
+#2 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(305): Dompdf\\Renderer\\Image->render(Object(Dompdf\\FrameDecorator\\Image))
+#3 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(140): Dompdf\\Renderer->_render_frame('image', Object(Dompdf\\FrameDecorator\\Image))
+#4 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Image))
+#5 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#6 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableCell))
+#7 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableRow))
+#8 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\TableRowGroup))
+#9 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Table))
+#10 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Renderer.php(207): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#11 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\FrameReflower\\Page.php(148): Dompdf\\Renderer->render(Object(Dompdf\\FrameDecorator\\Block))
+#12 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\FrameDecorator\\AbstractFrameDecorator.php(915): Dompdf\\FrameReflower\\Page->reflow(NULL)
+#13 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\dompdf\\dompdf\\src\\Dompdf.php(815): Dompdf\\FrameDecorator\\AbstractFrameDecorator->reflow()
+#14 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(244): Dompdf\\Dompdf->render()
+#15 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(188): Barryvdh\\DomPDF\\PDF->render()
+#16 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\barryvdh\\laravel-dompdf\\src\\PDF.php(214): Barryvdh\\DomPDF\\PDF->output()
+#17 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Http\\Controllers\\User\\RegistrationCardController.php(63): Barryvdh\\DomPDF\\PDF->download('kartu-pendaftar...')
+#18 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php(47): App\\Http\\Controllers\\User\\RegistrationCardController->download()
+#19 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(266): Illuminate\\Routing\\ControllerDispatcher->dispatch(Object(Illuminate\\Routing\\Route), Object(App\\Http\\Controllers\\User\\RegistrationCardController), 'download')
+#20 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(212): Illuminate\\Routing\\Route->runController()
+#21 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(808): Illuminate\\Routing\\Route->run()
+#22 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Http\\Middleware\\RoleMiddleware.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#24 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): App\\Http\\Middleware\\RoleMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure), 'user')
+#25 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(51): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Auth\\Middleware\\Authenticate.php(64): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Auth\\Middleware\\Authenticate->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(88): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#31 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#32 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#33 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#34 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#35 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#36 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(75): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#40 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#41 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#42 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(786): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#43 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(750): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#44 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(739): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#45 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(201): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#46 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware.php(19): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#48 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Livewire\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#49 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#50 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(31): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#51 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#52 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest.php(21): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#53 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(51): Illuminate\\Foundation\\Http\\Middleware\\TransformsRequest->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#54 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#55 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#56 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#57 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(110): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#58 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#59 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#60 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#61 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(58): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#62 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#63 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#64 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#65 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php(26): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#66 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePathEncoding->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#67 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#68 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(176): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#69 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(145): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#70 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#71 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\public\\index.php(12): Illuminate\\Foundation\\Application->handleRequest(Object(Illuminate\\Http\\Request))
+#72 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(23): require_once('C:\\\\Users\\\\za120\\\\...')
+#73 {main}
+"} 
+[2025-12-16 04:46:56] local.INFO: Profile accessed {"user_id":17,"has_pendaftaran":false} 
+[2025-12-16 04:47:31] local.INFO: RegistrationWizard mount {"user_id":17,"has_existing":false} 
+[2025-12-16 04:47:50] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2025-12-16 04:47:50] local.INFO: nextStep called {"currentStep":1} 
+[2025-12-16 04:47:50] local.INFO: Moved to next step {"newStep":2} 
+[2025-12-16 04:49:40] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2025-12-16 04:49:40] local.INFO: nextStep called {"currentStep":2} 
+[2025-12-16 04:49:52] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2025-12-16 04:49:52] local.INFO: nextStep called {"currentStep":2} 
+[2025-12-16 04:49:52] local.INFO: Moved to next step {"newStep":3} 
+[2025-12-16 04:50:22] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2025-12-16 04:50:22] local.INFO: nextStep called {"currentStep":3} 
+[2025-12-16 04:50:22] local.INFO: Moved to next step {"newStep":4} 
+[2025-12-16 04:51:47] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2025-12-16 04:51:47] local.INFO: nextStep called {"currentStep":4} 
+[2025-12-16 04:51:47] local.INFO: Moved to next step {"newStep":5} 
+[2025-12-16 04:51:49] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2025-12-16 04:51:49] local.INFO: nextStep called {"currentStep":5} 
+[2025-12-16 04:51:49] local.INFO: Moved to next step {"newStep":6} 
+[2025-12-16 04:52:44] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2025-12-16 04:52:44] local.INFO: submit() method called {"user_id":17,"currentStep":6} 
+[2025-12-16 04:52:44] local.INFO: Starting DB transaction  
+[2025-12-16 04:52:44] local.INFO: Registration successful {"user_id":17,"no_peserta":"20250012","pendaftaran_id":12} 
+[2025-12-16 04:52:44] local.INFO: Redirecting to profile page  
+[2025-12-16 04:52:45] local.INFO: Profile accessed {"user_id":17,"has_pendaftaran":true} 
+[2025-12-16 05:58:40] local.INFO: Profile accessed {"user_id":16,"has_pendaftaran":true} 
+[2025-12-16 07:15:26] local.INFO: Profile accessed {"user_id":17,"has_pendaftaran":true} 
+[2025-12-16 07:15:48] local.INFO: Profile accessed {"user_id":17,"has_pendaftaran":true} 
+[2026-01-09 02:51:50] local.INFO: Profile accessed {"user_id":18,"has_pendaftaran":false} 
+[2026-01-09 02:51:56] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 02:52:06] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 02:52:25] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2026-01-09 02:52:25] local.INFO: nextStep called {"currentStep":1} 
+[2026-01-09 02:52:26] local.INFO: Moved to next step {"newStep":2} 
+[2026-01-09 02:53:48] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2026-01-09 02:53:48] local.INFO: nextStep called {"currentStep":2} 
+[2026-01-09 02:53:48] local.INFO: Moved to next step {"newStep":3} 
+[2026-01-09 02:54:15] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2026-01-09 02:54:15] local.INFO: nextStep called {"currentStep":3} 
+[2026-01-09 02:54:15] local.INFO: Moved to next step {"newStep":4} 
+[2026-01-09 02:55:25] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 02:55:25] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 02:55:33] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 02:55:33] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 02:55:33] local.INFO: Moved to next step {"newStep":5} 
+[2026-01-09 02:55:35] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2026-01-09 02:55:35] local.INFO: nextStep called {"currentStep":5} 
+[2026-01-09 02:55:35] local.INFO: Moved to next step {"newStep":6} 
+[2026-01-09 04:43:28] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 07:35:11] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 07:35:34] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2026-01-09 07:35:34] local.INFO: nextStep called {"currentStep":1} 
+[2026-01-09 07:35:35] local.INFO: Moved to next step {"newStep":2} 
+[2026-01-09 07:36:44] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2026-01-09 07:36:44] local.INFO: nextStep called {"currentStep":2} 
+[2026-01-09 07:36:45] local.INFO: Moved to next step {"newStep":3} 
+[2026-01-09 07:37:06] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2026-01-09 07:37:06] local.INFO: nextStep called {"currentStep":3} 
+[2026-01-09 07:37:06] local.INFO: Moved to next step {"newStep":4} 
+[2026-01-09 07:38:19] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 07:38:19] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 07:38:19] local.INFO: Moved to next step {"newStep":5} 
+[2026-01-09 07:38:22] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2026-01-09 07:38:22] local.INFO: nextStep called {"currentStep":5} 
+[2026-01-09 07:38:22] local.INFO: Moved to next step {"newStep":6} 
+[2026-01-09 08:02:41] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 08:02:56] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2026-01-09 08:02:56] local.INFO: nextStep called {"currentStep":1} 
+[2026-01-09 08:02:56] local.INFO: Moved to next step {"newStep":2} 
+[2026-01-09 08:04:12] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2026-01-09 08:04:12] local.INFO: nextStep called {"currentStep":2} 
+[2026-01-09 08:04:12] local.INFO: Moved to next step {"newStep":3} 
+[2026-01-09 08:05:29] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2026-01-09 08:05:29] local.INFO: nextStep called {"currentStep":3} 
+[2026-01-09 08:05:30] local.INFO: Moved to next step {"newStep":4} 
+[2026-01-09 08:06:34] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 08:06:34] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 08:06:34] local.INFO: Moved to next step {"newStep":5} 
+[2026-01-09 08:06:36] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2026-01-09 08:06:36] local.INFO: nextStep called {"currentStep":5} 
+[2026-01-09 08:06:36] local.INFO: Moved to next step {"newStep":6} 
+[2026-01-09 08:07:09] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 08:07:21] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2026-01-09 08:07:21] local.INFO: nextStep called {"currentStep":1} 
+[2026-01-09 08:07:21] local.INFO: Moved to next step {"newStep":2} 
+[2026-01-09 08:08:11] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2026-01-09 08:08:11] local.INFO: nextStep called {"currentStep":2} 
+[2026-01-09 08:08:11] local.INFO: Moved to next step {"newStep":3} 
+[2026-01-09 08:08:43] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2026-01-09 08:08:43] local.INFO: nextStep called {"currentStep":3} 
+[2026-01-09 08:08:43] local.INFO: Moved to next step {"newStep":4} 
+[2026-01-09 08:10:06] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 08:10:06] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 08:10:18] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 08:10:18] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 08:10:18] local.INFO: Moved to next step {"newStep":5} 
+[2026-01-09 08:10:35] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2026-01-09 08:10:35] local.INFO: nextStep called {"currentStep":5} 
+[2026-01-09 08:10:35] local.INFO: Moved to next step {"newStep":6} 
+[2026-01-09 08:17:07] local.INFO: RegistrationWizard mount {"user_id":18,"has_existing":false} 
+[2026-01-09 08:50:34] local.INFO: handleSubmit called {"currentStep":1,"totalSteps":6} 
+[2026-01-09 08:50:34] local.INFO: nextStep called {"currentStep":1} 
+[2026-01-09 08:50:34] local.INFO: Moved to next step {"newStep":2} 
+[2026-01-09 08:52:12] local.INFO: handleSubmit called {"currentStep":2,"totalSteps":6} 
+[2026-01-09 08:52:12] local.INFO: nextStep called {"currentStep":2} 
+[2026-01-09 08:52:12] local.INFO: Moved to next step {"newStep":3} 
+[2026-01-09 08:52:50] local.INFO: handleSubmit called {"currentStep":3,"totalSteps":6} 
+[2026-01-09 08:52:50] local.INFO: nextStep called {"currentStep":3} 
+[2026-01-09 08:52:50] local.INFO: Moved to next step {"newStep":4} 
+[2026-01-09 08:54:31] local.INFO: handleSubmit called {"currentStep":4,"totalSteps":6} 
+[2026-01-09 08:54:31] local.INFO: nextStep called {"currentStep":4} 
+[2026-01-09 08:54:31] local.INFO: Moved to next step {"newStep":5} 
+[2026-01-09 08:54:32] local.INFO: handleSubmit called {"currentStep":5,"totalSteps":6} 
+[2026-01-09 08:54:32] local.INFO: nextStep called {"currentStep":5} 
+[2026-01-09 08:54:32] local.INFO: Moved to next step {"newStep":6} 
+[2026-01-09 08:55:45] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2026-01-09 08:55:45] local.INFO: submit() method called {"user_id":18,"currentStep":6} 
+[2026-01-09 08:55:45] local.INFO: Starting DB transaction  
+[2026-01-09 08:55:46] local.ERROR: Registration error {"user_id":18,"message":"Property [$bukti_pembayaran] not found on component: [registration-wizard]","file":"C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Component.php","line":105,"trace":"#0 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Livewire\\RegistrationWizard.php(359): Livewire\\Component->__get('bukti_pembayara...')
+#1 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Livewire\\RegistrationWizard.php(131): App\\Livewire\\RegistrationWizard->submit()
+#2 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(36): App\\Livewire\\RegistrationWizard->handleSubmit()
+#3 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Util.php(43): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(95): Illuminate\\Container\\Util::unwrapIfClosure(Object(Closure))
+#5 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod(Object(Illuminate\\Foundation\\Application), Array, Object(Closure))
+#6 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Wrapped.php(23): Illuminate\\Container\\BoundMethod::call(Object(Illuminate\\Foundation\\Application), Array, Array)
+#7 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleComponents\\HandleComponents.php(492): Livewire\\Wrapped->__call('handleSubmit', Array)
+#8 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleComponents\\HandleComponents.php(101): Livewire\\Mechanisms\\HandleComponents\\HandleComponents->callMethods(Object(App\\Livewire\\RegistrationWizard), Array, Object(Livewire\\Mechanisms\\HandleComponents\\ComponentContext))
+#9 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\LivewireManager.php(102): Livewire\\Mechanisms\\HandleComponents\\HandleComponents->update(Array, Array, Array)
+#10 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleRequests\\HandleRequests.php(94): Livewire\\LivewireManager->update(Array, Array, Array)
+#11 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php(47): Livewire\\Mechanisms\\HandleRequests\\HandleRequests->handleUpdate()
+#12 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(266): Illuminate\\Routing\\ControllerDispatcher->dispatch(Object(Illuminate\\Routing\\Route), Object(Livewire\\Mechanisms\\HandleRequests\\HandleRequests), 'handleUpdate')
+#13 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(212): Illuminate\\Routing\\Route->runController()
+#14 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(808): Illuminate\\Routing\\Route->run()
+#15 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#16 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(51): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#17 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#18 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(88): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#19 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#20 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#21 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#22 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#24 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(75): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#31 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(786): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#32 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(750): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#33 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(739): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#34 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(201): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#35 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#36 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware.php(19): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Livewire\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#40 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(47): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#41 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#42 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#44 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(110): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(58): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#51 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#52 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php(26): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#53 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePathEncoding->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#54 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#55 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(176): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#56 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(145): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#57 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#58 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\public\\index.php(12): Illuminate\\Foundation\\Application->handleRequest(Object(Illuminate\\Http\\Request))
+#59 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(23): require_once('C:\\\\Users\\\\za120\\\\...')
+#60 {main}"} 
+[2026-01-09 09:00:13] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2026-01-09 09:00:13] local.INFO: submit() method called {"user_id":18,"currentStep":6} 
+[2026-01-09 09:00:13] local.INFO: Starting DB transaction  
+[2026-01-09 09:00:13] local.ERROR: Registration error {"user_id":18,"message":"Property [$bukti_pembayaran] not found on component: [registration-wizard]","file":"C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Component.php","line":105,"trace":"#0 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Livewire\\RegistrationWizard.php(359): Livewire\\Component->__get('bukti_pembayara...')
+#1 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\app\\Livewire\\RegistrationWizard.php(131): App\\Livewire\\RegistrationWizard->submit()
+#2 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(36): App\\Livewire\\RegistrationWizard->handleSubmit()
+#3 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\Util.php(43): Illuminate\\Container\\BoundMethod::Illuminate\\Container\\{closure}()
+#4 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(95): Illuminate\\Container\\Util::unwrapIfClosure(Object(Closure))
+#5 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Container\\BoundMethod.php(35): Illuminate\\Container\\BoundMethod::callBoundMethod(Object(Illuminate\\Foundation\\Application), Array, Object(Closure))
+#6 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Wrapped.php(23): Illuminate\\Container\\BoundMethod::call(Object(Illuminate\\Foundation\\Application), Array, Array)
+#7 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleComponents\\HandleComponents.php(492): Livewire\\Wrapped->__call('handleSubmit', Array)
+#8 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleComponents\\HandleComponents.php(101): Livewire\\Mechanisms\\HandleComponents\\HandleComponents->callMethods(Object(App\\Livewire\\RegistrationWizard), Array, Object(Livewire\\Mechanisms\\HandleComponents\\ComponentContext))
+#9 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\LivewireManager.php(102): Livewire\\Mechanisms\\HandleComponents\\HandleComponents->update(Array, Array, Array)
+#10 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Mechanisms\\HandleRequests\\HandleRequests.php(94): Livewire\\LivewireManager->update(Array, Array, Array)
+#11 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\ControllerDispatcher.php(47): Livewire\\Mechanisms\\HandleRequests\\HandleRequests->handleUpdate()
+#12 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(266): Illuminate\\Routing\\ControllerDispatcher->dispatch(Object(Illuminate\\Routing\\Route), Object(Livewire\\Mechanisms\\HandleRequests\\HandleRequests), 'handleUpdate')
+#13 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Route.php(212): Illuminate\\Routing\\Route->runController()
+#14 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(808): Illuminate\\Routing\\Route->run()
+#15 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Routing\\Router->Illuminate\\Routing\\{closure}(Object(Illuminate\\Http\\Request))
+#16 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Middleware\\SubstituteBindings.php(51): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#17 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Routing\\Middleware\\SubstituteBindings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#18 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken.php(88): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#19 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\VerifyCsrfToken->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#20 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\View\\Middleware\\ShareErrorsFromSession.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#21 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\View\\Middleware\\ShareErrorsFromSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#22 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(121): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#23 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Session\\Middleware\\StartSession.php(64): Illuminate\\Session\\Middleware\\StartSession->handleStatefulRequest(Object(Illuminate\\Http\\Request), Object(Illuminate\\Session\\Store), Object(Closure))
+#24 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Session\\Middleware\\StartSession->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#25 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse.php(37): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#26 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\AddQueuedCookiesToResponse->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#27 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Cookie\\Middleware\\EncryptCookies.php(75): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#28 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Cookie\\Middleware\\EncryptCookies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#29 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#30 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(807): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#31 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(786): Illuminate\\Routing\\Router->runRouteWithinStack(Object(Illuminate\\Routing\\Route), Object(Illuminate\\Http\\Request))
+#32 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(750): Illuminate\\Routing\\Router->runRoute(Object(Illuminate\\Http\\Request), Object(Illuminate\\Routing\\Route))
+#33 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Routing\\Router.php(739): Illuminate\\Routing\\Router->dispatchToRoute(Object(Illuminate\\Http\\Request))
+#34 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(201): Illuminate\\Routing\\Router->dispatch(Object(Illuminate\\Http\\Request))
+#35 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(170): Illuminate\\Foundation\\Http\\Kernel->Illuminate\\Foundation\\Http\\{closure}(Object(Illuminate\\Http\\Request))
+#36 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\livewire\\livewire\\src\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware.php(19): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#37 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Livewire\\Features\\SupportDisablingBackButtonCache\\DisableBackButtonCacheMiddleware->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#38 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#39 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\ConvertEmptyStringsToNull->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#40 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\TrimStrings.php(47): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#41 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\TrimStrings->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#42 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePostSize.php(27): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#43 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePostSize->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#44 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance.php(110): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#45 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\PreventRequestsDuringMaintenance->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#46 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\HandleCors.php(49): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#47 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\HandleCors->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#48 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\TrustProxies.php(58): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#49 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\TrustProxies->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#50 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks.php(22): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#51 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Foundation\\Http\\Middleware\\InvokeDeferredCallbacks->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#52 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Http\\Middleware\\ValidatePathEncoding.php(26): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#53 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(209): Illuminate\\Http\\Middleware\\ValidatePathEncoding->handle(Object(Illuminate\\Http\\Request), Object(Closure))
+#54 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Pipeline\\Pipeline.php(127): Illuminate\\Pipeline\\Pipeline->Illuminate\\Pipeline\\{closure}(Object(Illuminate\\Http\\Request))
+#55 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(176): Illuminate\\Pipeline\\Pipeline->then(Object(Closure))
+#56 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Http\\Kernel.php(145): Illuminate\\Foundation\\Http\\Kernel->sendRequestThroughRouter(Object(Illuminate\\Http\\Request))
+#57 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\Application.php(1220): Illuminate\\Foundation\\Http\\Kernel->handle(Object(Illuminate\\Http\\Request))
+#58 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\public\\index.php(12): Illuminate\\Foundation\\Application->handleRequest(Object(Illuminate\\Http\\Request))
+#59 C:\\Users\\za120\\Downloads\\ppdb_sekolah_lrv12_versi_akhir (1)\\vendor\\laravel\\framework\\src\\Illuminate\\Foundation\\resources\\server.php(23): require_once('C:\\\\Users\\\\za120\\\\...')
+#60 {main}"} 
+[2026-01-09 09:05:21] local.INFO: handleSubmit called {"currentStep":6,"totalSteps":6} 
+[2026-01-09 09:05:21] local.INFO: submit() method called {"user_id":18,"currentStep":6} 
+[2026-01-09 09:05:21] local.INFO: Starting DB transaction  
+[2026-01-09 09:05:21] local.INFO: Registration successful {"user_id":18,"no_peserta":"20260001","pendaftaran_id":15} 
+[2026-01-09 09:05:25] local.INFO: Redirecting to profile page  
+[2026-01-09 09:05:26] local.INFO: Profile accessed {"user_id":18,"has_pendaftaran":true} 
+[2026-01-09 09:06:26] local.INFO: Profile accessed {"user_id":18,"has_pendaftaran":true} 
